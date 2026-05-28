@@ -1,0 +1,4 @@
+livekit-agents[deepgram,openai,cartesia,silero]>=0.11
+livekit>=0.17
+httpx>=0.27
+python-dotenv>=1.0
